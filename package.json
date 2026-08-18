@@ -1,0 +1,12 @@
+{
+  "name": "curastack",
+  "version": "0.1.0",
+  "description": "Django, in TypeScript, for one operator. Bootstraps the private curastack scaffold — you need read access to the repository.",
+  "license": "UNLICENSED",
+  "repository": "github:antillean-industries/curastack",
+  "type": "module",
+  "bin": { "curastack": "./bin/curastack.js" },
+  "files": ["bin", "readme.md"],
+  "engines": { "node": ">=22" },
+  "keywords": ["scaffold", "private"]
+}
